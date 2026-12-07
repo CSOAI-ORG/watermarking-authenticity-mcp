@@ -1,4 +1,3 @@
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/watermarking-authenticity-mcp.html)
 
 # Watermarking Authenticity MCP
 
@@ -142,7 +141,6 @@ MIT — MEOK AI Labs
 }
 </script>
 
-
 ## Sister MCPs
 
 Part of the MEOK **Governance** pack — designed to work together as a fleet. Install the whole pack with `npx meok-setup --pack governance`, or pick the ones you need:
@@ -155,7 +153,6 @@ Part of the MEOK **Governance** pack — designed to work together as a fleet. I
 - **AI Incident Reporting** → `uvx ai-incident-reporting-mcp` · [PyPI](https://pypi.org/project/ai-incident-reporting-mcp/) · [GitHub](https://github.com/CSOAI-ORG/ai-incident-reporting-mcp)
 
 Full catalogue + Anthropic Registry verify links: [https://meok.ai](https://meok.ai)
-
 
 ## Protocol coverage + Universal PAYG
 
@@ -184,9 +181,6 @@ Each tier above the free self-host adds HMAC-signed attestations verifiable at
 buyers can deploy without vendor-lock-in objections.
 
 <!-- mcp-name: io.github.CSOAI-ORG/watermarking-authenticity-mcp -->
-
-
-
 
 ## Configuration
 
