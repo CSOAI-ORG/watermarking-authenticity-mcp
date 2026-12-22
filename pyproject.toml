@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 [project]
 name = "watermarking-authenticity-mcp"
 readme = "README.md"
-version = "1.2.4"
+version = "1.2.5"
 description = "Watermarking Authenticity tools for AI agents. Capabilities: check watermark compliance, generate c2pa manifest, detect ai content. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
 requires-python = ">=3.10"
@@ -25,4 +25,5 @@ packages = ["."]
 only-include = ["server.py"]
 
 [project.scripts]
+watermarking-authenticity-mcp = "server:main"
 watermarking_authenticity_mcp = "server:main"
