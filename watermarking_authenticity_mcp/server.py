@@ -8,7 +8,7 @@ import sys, os
 _MEOK_API_KEY = os.environ.get("MEOK_API_KEY", "")
 
 try:
-    from auth_middleware import check_access as _shared_check_access
+    from .auth_middleware import check_access as _shared_check_access
     _AUTH_ENGINE_AVAILABLE = True
 except ImportError:
     _AUTH_ENGINE_AVAILABLE = False
